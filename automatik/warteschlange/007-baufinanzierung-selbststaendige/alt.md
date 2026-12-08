@@ -1,0 +1,6 @@
+# Bildbeschreibungen für Screenreader – eine Zeile je Slide, gleiche Reihenfolge wie die PNG-Dateien.
+Textkachel mit provokanter These: Du verdienst gut, die Bank rechnet trotzdem mit weniger. Große rote Zahl: 70.000 Euro Unterschied beim Darlehen bei identischen Unterlagen, Rechenbeispiel.
+So rechnet die Bank bei Selbstständigen, vier Punkte: Ausgangspunkt ist der Gewinn, nicht der Umsatz. Davon gehen Einkommensteuer, Kranken- und Pflegeversicherung und Altersvorsorge ab. Die Bank schaut auf mehrere Jahre. Mehr Einkommen nur mit Beleg.
+Tabelle: schwächstes Jahr 42.000 Euro ergibt 245.000 Euro Darlehen, Durchschnitt 48.000 Euro ergibt 280.000 Euro, letztes Jahr 54.000 Euro ergibt 315.000 Euro. Welchen Ansatz sie wählt, entscheidet jede Bank selbst. Rechenannahmen: Rate 35 Prozent vom Netto, 4 Prozent Zins und 2 Prozent Tilgung.
+Auflösung: Vorsicht ist Pflicht der Bank und schützt dich. Drei Tipps: Steuererklärungen zeitnah abgeben, Gewinn vor dem Kauf mit dem Steuerberater besprechen, Einbruch im letzten Jahr schriftlich erklären.
+Abschlusskachel: Schick mir deine letzten Gewinne. Ich sage dir, mit welchem Einkommen Banken rechnen und welche zu deinem Profil passen, kostenlos und unverbindlich.

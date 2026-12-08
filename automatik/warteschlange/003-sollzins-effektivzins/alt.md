@@ -1,0 +1,6 @@
+# Bildbeschreibungen für Screenreader – eine Zeile je Slide, gleiche Reihenfolge wie die PNG-Dateien.
+Textkachel mit provokanter These: Der Zins, den du siehst, ist nicht der Preis deines Kredits. Große Zahl: 4,07 Prozent effektiv aus 4,0 Prozent Sollzins, ganz ohne Gebühren. Sollzins als Rechenannahme.
+Zwei Karten: Der Sollzins rechnet Rate, Zinsanteil und Restschuld ohne Kosten, der Effektivzins vergleicht die Gesamtkosten als Jahreszins. Drin sind Zinsen, Zahlungsweise, verlangte Bewertung und Pflichtversicherungen, nicht drin Notar, Grundbuchgebühren und Bereitstellungszinsen.
+Tabelle zum Rechenbeispiel mit 300.000 Euro: Sollzins 4,00 Prozent, mit monatlicher Zahlung 4,07 Prozent, mit 600 Euro Bewertungskosten 4,09 Prozent, nur zehn Jahre Zinsbindung betrachtet 4,10 Prozent. Einmalkosten wiegen bei kurzer Zinsbindung schwerer.
+Auflösung: Der Effektivzins ist fair, für den Vergleich am selben Tag. Nur Gleiches vergleichen, Flexibilität wie Sondertilgungsrechte steht nicht drin, und er ist keine Prognose für die Zeit nach der Zinsbindung.
+Abschlusskachel: Schick mir deine Angebote. Ich lege sie kostenlos und unverbindlich mit gleichen Annahmen nebeneinander und zeige, wo die Unterschiede wirklich liegen.

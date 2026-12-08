@@ -1,0 +1,6 @@
+# Bildbeschreibungen für Screenreader – eine Zeile je Slide, gleiche Reihenfolge wie die PNG-Dateien.
+Textkachel mit provokanter These: Haus verkaufen? Die Bank schickt eine Rechnung. Große Zahl: 7.220 Euro Zinsschaden bei 200.000 Euro Restschuld, vier Jahre vor Ende der Zinsbindung, Rechenbeispiel mit angenommenen Zinsen.
+Wann die Vorfälligkeitsentschädigung anfällt, drei Punkte: Die Bank hat mit deinen Zinsen gerechnet und darf ihren Zinsschaden verlangen. Der Verkauf gibt das Recht zur Ablösung, befreit aber nicht von der Entschädigung. Keine feste Obergrenze, es zählen Zinsabstand, Restlaufzeit und Restschuld.
+Tabelle: So rechnet die Bank. Ohne Sondertilgungsrecht Zahlungen bis Ende 222.534 Euro, Barwert mit 2,0 Prozent 207.220 Euro, minus Restschuld 200.000 Euro, Zinsschaden 7.220 Euro. Mit 10.000 Euro Sondertilgungsrecht je Jahr 220.672, 206.634 und Zinsschaden 6.634 Euro. Alles Rechenannahmen.
+Auflösung: Die Bank ersetzt ihren Schaden, nicht mehr. Gar nichts fällt an zum Ende der Zinsbindung, zehn Jahre nach Vollauszahlung, im Sondertilgungsrahmen und wenn der Vertrag die Pflichtangaben nicht ausreichend enthält.
+Abschlusskachel: Erst rechnen, dann verkaufen. Schick mir Restschuld, Zinssatz und Ende deiner Zinsbindung, ich rechne kostenlos und unverbindlich aus, ob eine Entschädigung droht.

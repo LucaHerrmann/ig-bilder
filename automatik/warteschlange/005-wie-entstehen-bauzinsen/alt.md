@@ -1,0 +1,6 @@
+# Bildbeschreibungen für Screenreader – eine Zeile je Slide, gleiche Reihenfolge wie die PNG-Dateien.
+Textkachel: „Die EZB senkt – dann wird's billiger.“ Große rote Schrift: Nicht automatisch. Dein Bauzins für zehn Jahre hängt vor allem an etwas anderem.
+Zwei Karten: Variable Darlehen und kurze Bindung folgen dem Leitzins und dem Geldmarkt recht eng. Lange Zinsbindung folgt Bundesanleihen und Pfandbriefen. Rechnen alle mit einer Senkung, können die Anleiherenditen schon vorher gefallen sein; die EZB-Entscheidung selbst bewegt die Bauzinsen dann kaum.
+Tabelle der Bausteine eines Bauzinses mit deinem Einfluss: Refinanzierung keiner, Zinsbindung du wählst die Länge, Risikoaufschlag Eigenkapital, Unterlagen und Objekt, Kosten und Marge mehrere Banken vergleichen, Extras nur was du brauchst. 0,1 Prozentpunkte mehr kosten im Beispiel 25 Euro im Monat und rund 2.600 Euro Zinsen in zehn Jahren, Rechenannahme 300.000 Euro und 2 Prozent Tilgung.
+Auflösung: Der Leitzins ist nicht egal, er wirkt direkt auf kurze Zinsen und auf lange über Erwartungen. Keine Bank würfelt, Unterschiede kommen von Refinanzierung, Kosten und Zielen. Eine Zinsprognose gibt es bewusst nicht.
+Abschlusskachel: Schick mir deine Eckdaten. Mit Kaufpreis, Eigenkapital und gewünschter Zinsbindung vergleiche ich kostenlos und unverbindlich die Angebote mehrerer Banken am selben Tag.

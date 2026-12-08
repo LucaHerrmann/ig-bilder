@@ -1,0 +1,6 @@
+# Bildbeschreibungen für Screenreader – eine Zeile je Slide, gleiche Reihenfolge wie die PNG-Dateien.
+Textkachel: Das Baby kommt. Die Rate bleibt. Große Zahl: minus 595 Euro weniger Rate im Monat wären drin, aber nur mit einer bestimmten Klausel im Vertrag. Rechenbeispiel mit 300.000 Euro und angenommen 4,0 Prozent Sollzins.
+Tilgung neu wählen, Zins bleibt gleich. Kein Gesetz gibt dieses Recht, nur der Darlehensvertrag. Prüfpunkte: Anzahl der Wechsel, Spanne der Tilgungssätze, Sperrfrist ab Auszahlung und Höchstlaufzeit, Kosten.
+Rechenbeispiel zwei Jahre Elternzeit mit Tilgung 1 Prozent: Rate Jahr 4 bis 5 1.750 Euro ohne Wechsel, 1.154,55 Euro mit Wechsel. Restschuld nach 10 Jahren 189.563 gegen 215.404 Euro. Schuldenfrei nach 21 J. 3 M. gegen 24 J. 6 M.. Der Preis: 25.841 Euro mehr Restschuld.
+Auflösung: Die Bank muss das nicht. Ohne Klausel kein Anspruch, Flexibilität kann im Sollzins stecken, die Option senkt bei vorzeitiger Ablösung die Vorfälligkeitsentschädigung, bei der Anschlussfinanzierung wird die Tilgung ohnehin neu festgelegt.
+Abschlusskachel: Schick mir deine Darlehensdaten. Mit Restschuld, Sollzins und Tilgung rechne ich kostenlos und unverbindlich aus, was eine andere Rate für Restschuld und Laufzeit bedeutet.
