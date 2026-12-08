@@ -1,0 +1,6 @@
+# Bildbeschreibungen für Screenreader – eine Zeile je Slide, gleiche Reihenfolge wie die PNG-Dateien.
+Textkachel: Du zahlst heute für einen Zins, den du erst in Jahren brauchst. Das heißt Forward-Darlehen, und der Preis steht nicht auf dem Etikett.
+So funktioniert es: Du sicherst dir den Zins jetzt für die Anschlussfinanzierung, die Bank verlangt einen Aufschlag je Monat Vorlauf im Zinssatz, der Vertrag ist verbindlich, auch wenn die Zinsen fallen.
+Tabelle bei 200.000 Euro Restschuld und 0,02 Prozentpunkten Aufschlag je Monat als Rechenannahme: 12 Monate Vorlauf plus 0,24 Prozentpunkte, 40 Euro mehr pro Monat. 24 Monate plus 0,48 Prozentpunkte, 80 Euro. 36 Monate plus 0,72 Prozentpunkte, 120 Euro. Große Zahl: plus 80 Euro Mehrzins im Monat bei 24 Monaten Vorlauf.
+Auflösung: Forward ist eine Versicherung. Steigt der Zins um mehr als den Aufschlag, im Beispiel 0,48 Prozentpunkte, hast du gewonnen, sonst hast du Sicherheit gekauft. Vorlauf so kurz wie möglich, aufschlagfreie Monate nutzen, bei knappem Budget zählt Planbarkeit.
+Abschlusskachel: Schick mir dein Ablaufdatum. Mit Restschuld und Ende der Zinsbindung rechne ich kostenlos und unverbindlich aus, ob und ab wann sich ein Forward lohnt.

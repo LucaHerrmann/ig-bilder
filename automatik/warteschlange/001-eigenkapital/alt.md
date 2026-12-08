@@ -1,0 +1,6 @@
+# Bildbeschreibungen für Screenreader – eine Zeile je Slide, gleiche Reihenfolge wie die PNG-Dateien.
+Textkachel: „20 Prozent plus Nebenkosten.“ Wer hat das schon? Große Zahl: 122.000 Euro Eigenkapital verlangt die Faustregel bei 400.000 Euro Kaufpreis, Beispiel Baden-Württemberg mit Makler.
+Tabelle der Faustregel bei 400.000 Euro Kaufpreis: 20 Prozent Anteil Kaufpreis 80.000 Euro, Grunderwerbsteuer Baden-Württemberg 5,0 Prozent 20.000 Euro, Notar und Grundbuch ca. 2 Prozent 8.000 Euro, Makler Käuferanteil 3,57 Prozent 14.280 Euro, zusammen 122.280 Euro.
+Drei Wege zum selben Haus: Faustregel 122.280 Euro Eigenkapital, 320.000 Euro Darlehen, 80 Prozent vom Preis. Nur Nebenkosten 42.280 Euro Eigenkapital, 400.000 Euro Darlehen, 100 Prozent. Ohne Eigenkapital 442.280 Euro Darlehen, 110,6 Prozent. Banken erwarten in der Regel mindestens die Nebenkosten aus eigener Tasche.
+Auflösung: Mehr Eigenkapital bleibt besser, es senkt Darlehen und oft den Zinssatz. Null Euro kann mit sehr guter Bonität gehen, meist zu höherem Zins. Rücklage für Umzug und Reparaturen behalten. Auch Bausparguthaben oder ein schuldenfreies Grundstück können zählen.
+Abschlusskachel: Schick mir deinen Kaufpreis. Mit Kaufpreis, Bundesland und Erspartem rechne ich kostenlos und unverbindlich aus, wie viel Eigenkapital du wirklich brauchst.
