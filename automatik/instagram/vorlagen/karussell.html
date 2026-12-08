@@ -1,0 +1,169 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Karussell-Slide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="basis.css">
+<style>
+  /* Aufbau wie in den bisherigen Beitraegen: unscharfes Foto, darauf eine
+     weisse Karte, Pille oben links, Logo unten links, Pfeil unten rechts.
+     Schrift und Farben kommen aber von der Website - Source Serif fuer die
+     grossen Zahlen, Inter Tight fuer alles andere. */
+
+  .slide {
+    position: relative;
+    width: 1080px; height: 1350px;
+    overflow: hidden;
+    font-family: var(--font-body);
+  }
+  .foto {
+    position: absolute; inset: 0;
+    background-image: url('fotos/{{FOTO}}');
+    background-size: cover;
+    background-position: center;
+    filter: blur(3px) saturate(.85);
+    transform: scale(1.06);
+  }
+  .schleier {
+    position: absolute; inset: 0;
+    background: linear-gradient(160deg, rgba(22,33,62,.58), rgba(22,33,62,.40));
+  }
+
+  .pille {
+    position: absolute; top: 54px; left: 54px;
+    display: flex; align-items: center; gap: 15px;
+    background: var(--navy);
+    color: #fff;
+    padding: 20px 34px;
+    border-radius: 999px;
+    font-size: 26px; font-weight: 600;
+    letter-spacing: .14em; text-transform: uppercase;
+  }
+  .pille::before {
+    content: ''; width: 15px; height: 15px;
+    border-radius: 50%; background: var(--gold);
+  }
+
+  .karte {
+    position: absolute;
+    top: 152px; left: 54px; right: 54px; bottom: 218px;
+    background: var(--bg);
+    border-radius: 46px;
+    padding: 74px 66px;
+    display: flex; flex-direction: column;
+    overflow: hidden;
+    box-shadow: 0 30px 70px rgba(14,23,41,.28);
+  }
+
+  h2 {
+    font-family: var(--font-display);
+    font-size: 78px; font-weight: 700;
+    line-height: 1.06; letter-spacing: -.02em;
+    color: var(--navy);
+  }
+  h2 .blau { color: var(--accent); }
+  .strich { width: 132px; height: 7px; background: var(--gold); border-radius: 4px; margin: 34px 0 0; }
+
+  .gross {
+    font-family: var(--font-display);
+    font-size: 176px; font-weight: 700;
+    line-height: 1; letter-spacing: -.03em;
+    color: var(--accent);
+  }
+  .gross--rot { color: var(--danger); }
+  .bildtext { font-size: 34px; font-weight: 500; color: var(--text-soft); margin-top: 16px; }
+
+  p { font-size: 34px; line-height: 1.5; color: var(--text-soft); }
+  p strong { color: var(--navy); font-weight: 600; }
+  p + p { margin-top: 26px; }
+
+  /* Wertkarten wie in den bisherigen Beitraegen */
+  .karten { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .wk { border-radius: 26px; padding: 34px 38px; }
+  .wk--blau { background: var(--accent-light); }
+  .wk--gold { background: var(--gold-light); }
+  .wk__label { font-size: 27px; font-weight: 600; color: var(--text-soft); }
+  .wk__zahl {
+    font-family: var(--font-display);
+    font-size: 66px; font-weight: 700; line-height: 1.1; margin-top: 6px;
+  }
+  .wk--blau .wk__zahl { color: var(--accent); }
+  .wk--gold .wk__zahl { color: var(--gold); }
+  .wk__zusatz { font-size: 25px; color: var(--text-muted); margin-top: 4px; }
+
+  .liste { list-style: none; }
+  .liste li {
+    font-size: 34px; line-height: 1.42; color: var(--text-soft);
+    padding-left: 54px; position: relative;
+  }
+  .liste li + li { margin-top: 26px; }
+  .liste li::before {
+    content: '✓'; position: absolute; left: 0; top: -2px;
+    color: var(--gold); font-weight: 700; font-size: 36px;
+  }
+  .liste strong { color: var(--navy); font-weight: 600; }
+
+  .fussnote {
+    margin-top: auto;
+    font-size: 24px; line-height: 1.45; color: var(--text-muted);
+  }
+
+  .logobox {
+    position: absolute; left: 54px; bottom: 54px;
+    background: #fff; border-radius: 22px;
+    padding: 22px 30px;
+  }
+  .logobox img { height: 74px; width: auto; display: block; }
+
+  .pfeil {
+    position: absolute; right: 54px; bottom: 54px;
+    width: 104px; height: 104px; border-radius: 50%;
+    background: var(--accent); color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 48px; font-weight: 600;
+  }
+  .pfeil--aus { background: var(--gold); }
+
+  /* Kompakte Wertkarten, wenn vier Stueck plus Text auf eine Slide muessen */
+  .karten--eng { gap: 20px; }
+  .karten--eng .wk { padding: 26px 32px; border-radius: 22px; }
+  .karten--eng .wk__label { font-size: 25px; }
+  .karten--eng .wk__zahl { font-size: 58px; }
+  .karten--eng .wk__zusatz { font-size: 23px; }
+
+  /* Zinsstaffel nach Beleihungsauslauf - wie die Tabelle auf der Website */
+  .staffel { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  .staffel th {
+    font-size: 25px; font-weight: 600; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--text-muted);
+    text-align: right; padding: 0 0 18px;
+  }
+  .staffel th:first-child { text-align: left; }
+  .staffel td {
+    font-size: 36px; color: var(--navy);
+    padding: 20px 0; border-top: 2px solid var(--border);
+    text-align: right;
+  }
+  .staffel td:first-child { text-align: left; font-size: 32px; color: var(--text-soft); }
+  .staffel .zins {
+    font-family: var(--font-display);
+    font-size: 44px; font-weight: 600; color: var(--accent);
+  }
+  .staffel tr.hebel td { border-top-width: 3px; border-top-color: var(--gold); }
+  .staffel tr.hebel .zins { color: var(--gold); }
+</style>
+
+<div class="slide">
+  <div class="foto"></div>
+  <div class="schleier"></div>
+
+  <div class="pille">{{PILLE}}</div>
+
+  <div class="karte">
+    {{INHALT}}
+  </div>
+
+  <div class="logobox"><img src="logo-text.png" alt="Ihr Finanzierungsspezialist"></div>
+  <div class="pfeil {{PFEIL_KLASSE}}">{{PFEIL}}</div>
+</div>

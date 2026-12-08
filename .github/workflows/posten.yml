@@ -1,0 +1,55 @@
+# Instagram und Facebook automatisch bespielen - laeuft bei GitHub, nicht auf dem Laptop.
+# Montag: naechster Themenbeitrag aus automatik/warteschlange/
+# Donnerstag: Zins-Update aus den Live-Daten der Website
+# Details: automatik/lauf.py und im Projekt instagram/README.md, Abschnitt "Automatik".
+name: Instagram und Facebook posten
+
+on:
+  schedule:
+    # Zeiten in UTC: 08:30 UTC = 09:30 Uhr im Winter, 10:30 Uhr im Sommer.
+    # GitHub startet geplante Laeufe oft mit Verspaetung, teils um Stunden.
+    - cron: "30 8 * * 1"
+    - cron: "30 8 * * 4"
+  workflow_dispatch:
+    inputs:
+      modus:
+        description: "probe = nur pruefen, thema = naechsten Beitrag posten, zins = Zins-Update posten"
+        type: choice
+        options: [probe, thema, zins]
+        default: probe
+
+permissions:
+  contents: write
+
+concurrency:
+  group: posten
+  cancel-in-progress: false
+
+jobs:
+  posten:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TZ: Europe/Berlin
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pakete
+        run: pip install --quiet -r automatik/requirements.txt
+
+      - name: Lauf
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          ZEITPLAN: ${{ github.event.schedule }}
+          MODUS: ${{ inputs.modus }}
+        run: |
+          if [ "$ZEITPLAN" = "30 8 * * 1" ]; then MODUS=thema; fi
+          if [ "$ZEITPLAN" = "30 8 * * 4" ]; then MODUS=zins; fi
+          python automatik/lauf.py "${MODUS:-probe}"

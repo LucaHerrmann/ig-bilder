@@ -1,0 +1,21 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Profilbild</title>
+<link rel="stylesheet" href="basis.css">
+<style>
+  /* Quadratisches Profilbild. Facebook und Instagram zeigen es als KREIS -
+     die Ecken werden also weggeschnitten. Das Logo darf daher nicht zu breit
+     werden, sonst stossen die Seiten an den Kreisrand.
+
+     Bei 74 % Breite liegt die weiteste Ecke des Logos rechnerisch bei 0,45 des
+     Radius vom Mittelpunkt - also sicher innerhalb des Kreises (0,5), aber
+     deutlich groesser als die bisherigen rund 48 %. */
+  .pb {
+    width: 1080px; height: 1080px;
+    background: var(--bg);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .pb img { width: 74%; height: auto; display: block; }
+</style>
+
+<div class="pb"><img src="logo-symbol.svg" alt="Ihr Finanzierungsspezialist"></div>

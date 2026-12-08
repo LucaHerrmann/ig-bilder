@@ -1,0 +1,66 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Feed – Slide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="basis.css">
+<style>
+  /* Eine Slide eines Karussells. Die Rolle steuert das Aussehen:
+     titel   - erste Slide, dunkel, faengt den Blick im Feed
+     inhalt  - mittlere Slides, hell, ruhig lesbar
+     schluss - letzte Slide, Handlungsaufforderung */
+  .kachel--feed.rolle-titel   { background: var(--navy); color: #fff; }
+  .kachel--feed.rolle-schluss { background: var(--bg-alt); }
+
+  .rolle-titel .dachzeile { color: var(--gold); }
+  .rolle-titel .fuss { border-top-color: rgba(255,255,255,.22); color: rgba(255,255,255,.65); }
+  .rolle-titel .fuss strong { color: #fff; }
+  .rolle-titel .untertitel { color: rgba(255,255,255,.78); }
+
+  .titelblock .zierlinie { margin: 30px 0 28px; }
+  .untertitel { font-size: 33px; line-height: 1.45; color: var(--text-soft); margin-top: 26px; max-width: 24ch; }
+
+  .inhalt { margin-top: 54px; font-size: 36px; line-height: 1.55; color: var(--text-soft); }
+  .inhalt strong { color: var(--navy); font-weight: 600; }
+  .inhalt p + p { margin-top: 28px; }
+
+  /* Nummer fuer Aufzaehlungs-Slides ("Fehler 2 von 3") */
+  .nummer {
+    font-family: var(--font-display);
+    font-size: 150px;
+    font-weight: 600;
+    line-height: .85;
+    color: var(--gold);
+    opacity: .28;
+  }
+
+  .wischen {
+    position: absolute;
+    right: 90px; bottom: 150px;
+    font-size: 27px; font-weight: 600;
+    color: var(--gold);
+    display: flex; align-items: center; gap: 12px;
+  }
+</style>
+
+<div class="kachel kachel--feed rolle-{{ROLLE}}">
+  <div class="kopf">
+    <img src="logo.svg" alt="Ihr Finanzierungsspezialist">
+  </div>
+
+  <div class="titelblock" style="margin-top:70px">
+    <div class="dachzeile">{{DACHZEILE}}</div>
+    <div class="zierlinie"></div>
+    <h1>{{TITEL}}</h1>
+    <p class="untertitel">{{UNTERTITEL}}</p>
+  </div>
+
+  <div class="inhalt">{{INHALT}}</div>
+  <div class="wischen">{{WISCHEN}}</div>
+
+  <div class="fuss">
+    <div class="quelle">{{QUELLE}}</div>
+    <div><strong>online-finanzierungsspezialist.de</strong></div>
+  </div>
+</div>

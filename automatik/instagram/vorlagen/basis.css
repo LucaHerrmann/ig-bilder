@@ -1,0 +1,88 @@
+/* Gemeinsame Gestaltung aller Kacheln - uebernimmt die Farben und Schriften
+   der Website (Website/assets/css/style.css). Wird von jeder Vorlage
+   eingebunden; Aenderungen hier wirken auf alle Formate. */
+
+:root {
+  --navy:        #16213e;
+  --navy-dark:   #0e1729;
+  --text-soft:   #5d6577;
+  --text-muted:  #91929c;
+  --accent:      #2563eb;
+  --accent-dark: #1d4ed8;
+  --gold:        #a8781f;
+  --gold-light:  #f5ecd8;
+  --bg:          #faf9f6;
+  --bg-alt:      #f3f1ec;
+  --surface:     #ffffff;
+  --border:      #e6e2d8;
+  --success:     #1a7f4b;
+  --danger:      #a8342a;
+
+  --font-display: 'Source Serif 4', Georgia, serif;
+  --font-body:    'Inter Tight', 'Segoe UI', system-ui, sans-serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--navy);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Die Kachel selbst. Das Format bestimmt jede Vorlage ueber .kachel--story
+   bzw. .kachel--feed; die Fenstergroesse beim Rendern muss dazu passen. */
+.kachel {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+}
+.kachel--story { width: 1080px; height: 1920px; padding: 150px 90px 170px; }
+.kachel--feed  { width: 1080px; height: 1350px; padding: 90px; }
+
+/* Goldene Linie als wiederkehrendes Erkennungsmerkmal */
+.zierlinie {
+  width: 96px; height: 5px;
+  background: var(--gold);
+  border-radius: 3px;
+}
+
+.kopf { display: flex; align-items: center; gap: 22px; }
+.kopf img { height: 62px; width: auto; }
+
+.dachzeile {
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+}
+.kachel--story h1 { font-size: 92px; }
+.kachel--feed  h1 { font-size: 78px; }
+
+.fuss {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
+  border-top: 2px solid var(--border);
+  padding-top: 34px;
+  font-size: 26px;
+  color: var(--text-muted);
+}
+.fuss strong { color: var(--navy); font-weight: 600; }
+
+/* Quellenangabe - gehoert auf jede Kachel, die Zahlen zeigt.
+   Grundregel aus webseite/chart/zinschart.md: keine Zahl ohne Herkunft. */
+.quelle { font-size: 24px; line-height: 1.45; color: var(--text-muted); }

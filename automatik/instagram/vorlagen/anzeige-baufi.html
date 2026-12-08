@@ -1,0 +1,137 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Meta-Anzeige Baufinanzierung allgemein</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="basis.css">
+<style>
+  /* Anzeigenmotive "Baufinanzierung allgemein" (marketing/anzeigen/2026-10-26-...).
+     Abgeleitet von anzeige.html, mit zwei Unterschieden:
+     1. Ein frei belegbares Bildelement {{VISUAL}} (Regler, Vergleich, 1 -> 850+).
+     2. 9:16 haelt die Sicherheitszonen von Stories und Reels ein: oben rund 14 %
+        (Profilzeile), unten rund 35 % (Bildtext, Button, Bedienelemente bei Reels)
+        bleiben frei von Text. */
+
+  .ad { position: relative; overflow: hidden; font-family: var(--font-body); }
+  .ad--1x1  { width: 1080px; height: 1080px; }
+  .ad--4x5  { width: 1080px; height: 1350px; }
+  .ad--9x16 { width: 1080px; height: 1920px; }
+
+  .foto {
+    position: absolute; inset: 0;
+    background-image: url('fotos/{{FOTO}}');
+    background-size: cover; background-position: {{FOTO_POS}};
+  }
+  .schleier {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(100deg,
+        rgba(14,23,41,.92) 0%, rgba(14,23,41,.80) 50%,
+        rgba(14,23,41,.30) 78%, rgba(14,23,41,.02) 100%),
+      linear-gradient(180deg, rgba(14,23,41,.12), rgba(14,23,41,.32));
+  }
+  .ad--9x16 .schleier {
+    background: linear-gradient(180deg,
+      rgba(14,23,41,.45) 0%, rgba(14,23,41,.86) 18%,
+      rgba(14,23,41,.86) 60%, rgba(14,23,41,.25) 76%, rgba(14,23,41,.45) 100%);
+  }
+
+  .inhalt {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 80px 84px;
+    color: #fff;
+  }
+  /* 9:16: Textblock zwischen 270 px oben und 670 px unten */
+  .ad--9x16 .inhalt { padding: 290px 84px 670px; }
+
+  .logo {
+    background: #fff; border-radius: 18px; padding: 16px 22px;
+    align-self: flex-start; margin-bottom: 40px;
+  }
+  .logo img { height: 52px; width: auto; display: block; }
+  .ad--9x16 .logo { margin-bottom: 36px; }
+
+  h1 {
+    font-family: var(--font-display); font-weight: 700;
+    line-height: 1.07; letter-spacing: -.02em; margin-bottom: 24px;
+  }
+  .ad--1x1  h1 { font-size: 80px; }
+  .ad--4x5  h1 { font-size: 88px; }
+  .ad--9x16 h1 { font-size: 80px; }
+  h1 .gold { color: var(--gold); }
+
+  .sub { font-size: 34px; line-height: 1.38; color: rgba(255,255,255,.84); max-width: 25ch; }
+  .ad--9x16 .sub { font-size: 32px; }
+  .sub:empty { display: none; }
+
+  .visual { margin-top: 34px; }
+  .visual:empty { display: none; }
+  .ad--9x16 .visual { margin-top: 26px; }
+
+  .beleg {
+    display: flex; align-items: center; gap: 14px; margin-top: 30px;
+    font-size: 28px; font-weight: 500; color: rgba(255,255,255,.72);
+  }
+  .beleg::before {
+    content: ''; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--gold); flex: none;
+  }
+
+  .knopf {
+    align-self: flex-start; margin-top: 40px;
+    background: var(--gold); color: var(--navy-dark);
+    font-size: 32px; font-weight: 700; padding: 26px 44px; border-radius: 999px;
+  }
+  .ad--9x16 .knopf { margin-top: 34px; }
+
+  /* --- Bildelement 1: Rechner-Regler --- */
+  .regler { width: 640px; max-width: 100%; }
+  .regler .zeile { display: flex; justify-content: space-between; font-size: 26px;
+                   color: rgba(255,255,255,.7); margin-bottom: 14px; }
+  .regler .bahn { position: relative; height: 12px; border-radius: 6px;
+                  background: rgba(255,255,255,.18); }
+  .regler .fuell { position: absolute; left: 0; top: 0; bottom: 0; width: 58%;
+                   border-radius: 6px; background: var(--gold); }
+  .regler .knauf { position: absolute; left: 58%; top: 50%; width: 40px; height: 40px;
+                   margin: -20px 0 0 -20px; border-radius: 50%; background: #fff;
+                   box-shadow: 0 0 0 8px rgba(168,120,31,.35); }
+  .regler + .regler { margin-top: 30px; }
+
+  /* --- Bildelement 2: Gegenueberstellung --- */
+  .vergleich { display: grid; gap: 16px; max-width: 760px; }
+  .vergleich .feld { border-radius: 20px; padding: 22px 28px; font-size: 30px; line-height: 1.3; }
+  .vergleich .bank { background: rgba(255,255,255,.08); color: rgba(255,255,255,.72);
+                     border: 2px solid rgba(255,255,255,.16); }
+  .vergleich .wir  { background: rgba(168,120,31,.18); color: #fff;
+                     border: 2px solid var(--gold); }
+  .vergleich b { display: block; font-size: 22px; letter-spacing: .12em; text-transform: uppercase;
+                 margin-bottom: 6px; color: rgba(255,255,255,.6); font-weight: 600; }
+  .vergleich .wir b { color: var(--gold); }
+
+  /* --- Bildelement 3: 1 -> 850+ --- */
+  .zahl { display: flex; align-items: center; gap: 34px; font-family: var(--font-display);
+          font-weight: 700; line-height: 1; }
+  .zahl .eins { font-size: 130px; color: rgba(255,255,255,.4); position: relative; }
+  .zahl .eins::after { content: ''; position: absolute; left: -14px; right: -14px; top: 52%;
+                       height: 10px; background: var(--danger); transform: rotate(-14deg);
+                       border-radius: 5px; }
+  .zahl .pfeil { font-family: var(--font-body); font-size: 70px; color: rgba(255,255,255,.55); }
+  .zahl .viele { font-size: 150px; color: var(--gold); }
+  .ad--1x1 .zahl .eins { font-size: 110px; }
+  .ad--1x1 .zahl .viele { font-size: 126px; }
+</style>
+
+<div class="ad ad--{{FORMAT}}">
+  <div class="foto"></div>
+  <div class="schleier"></div>
+  <div class="inhalt">
+    <div class="logo"><img src="logo-text.png" alt="Ihr Finanzierungsspezialist"></div>
+    <h1>{{TITEL}}</h1>
+    <div class="sub">{{SUB}}</div>
+    <div class="visual">{{VISUAL}}</div>
+    <div class="beleg">{{BELEG}}</div>
+    <div class="knopf">{{CTA}}</div>
+  </div>
+</div>

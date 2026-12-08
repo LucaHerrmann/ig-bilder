@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 84" role="img" aria-label="Ihr Finanzierungsspezialist">
+  <title>Ihr Finanzierungsspezialist</title>
+  <!--
+    Bogen mit ausgespartem Haus. Die Flaeche wird diagonal geteilt:
+    links Navy, rechts Petrol. Der Schnitt laeuft von der Giebelspitze
+    schraeg nach rechts oben zur Oberkante.
+  -->
+  <defs>
+    <path id="fs-arch" fill-rule="evenodd"
+          d="M4,80 V34 A34,30 0 0 1 38,4 H82 A34,30 0 0 1 116,34 V80 Z
+             M34,80 V39 L60,18 L86,39 V80 Z"/>
+    <clipPath id="fs-left">
+      <path d="M0,0 L78,0 L60,18 L60,84 L0,84 Z"/>
+    </clipPath>
+  </defs>
+  <use href="#fs-arch" fill="#4A968F"/>
+  <use href="#fs-arch" fill="#1D3A5C" clip-path="url(#fs-left)"/>
+</svg>
