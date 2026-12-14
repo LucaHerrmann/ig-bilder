@@ -166,6 +166,27 @@ def ablegen(ordner, name):
     shutil.rmtree(quelle)
 
 
+def thema_kuerzlich(tage=3):
+    """Name eines Themenbeitrags, der in den letzten `tage` Tagen veroeffentlicht wurde,
+    sonst None. Schuetzt vor Doppelposts, wenn GitHub einen Zeitplan-Lauf stark
+    verspaetet startet und der Beitrag inzwischen von Hand angestossen wurde."""
+    if not os.path.isdir(VEROEFFENTLICHT):
+        return None
+    grenze = datetime.datetime.now() - datetime.timedelta(days=tage)
+    for name in os.listdir(VEROEFFENTLICHT):
+        if name.endswith("zinsupdate"):
+            continue
+        nachweis = os.path.join(VEROEFFENTLICHT, name, "veroeffentlicht.txt")
+        try:
+            with open(nachweis, encoding="utf-8") as f:
+                zeit = datetime.datetime.strptime(f.read()[:16], "%Y-%m-%d %H:%M")
+        except (OSError, ValueError):
+            continue
+        if zeit >= grenze:
+            return name
+    return None
+
+
 def main():
     modus = sys.argv[1] if len(sys.argv) > 1 else "probe"
     if modus not in ("thema", "zins", "probe"):
@@ -189,6 +210,11 @@ def main():
     if modus == "thema":
         if not vorrat:
             raise SystemExit("Warteschlange leer - kein Themenbeitrag heute. Bitte nachfuellen.")
+        frisch = thema_kuerzlich()
+        if frisch:
+            print(f"  Themenbeitrag {frisch} kam erst in den letzten 3 Tagen - "
+                  f"kein zweiter (z. B. verspaeteter Zeitplan nach Lauf von Hand).")
+            return
         ordner, name = WARTESCHLANGE, vorrat[0]
     else:
         ordner, name = zins_bauen()
